@@ -31,7 +31,7 @@ Worked as Associate SAP consultant where I was handling material management, Pay
 [Linkedin](https://www.linkedin.com/in/alok-kori-329b35170/)
 
 •	DOB:- 
-        30-Jan-1989
+        28-Jan-1989
 
 •	Languages :-
         Hindi
